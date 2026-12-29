@@ -34,10 +34,14 @@
   </url>
   <url>
     <loc>https://uraniumfinance.com/market-data</loc>
-      <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://uraniumfinance.com/resources</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://uraniumfinance.com/tools/uranium-price-calculator</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
